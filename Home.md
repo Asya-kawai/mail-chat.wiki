@@ -128,28 +128,28 @@ User:
 
 User space:
   - User space list
-  - User space name(= user email address)
 ```
 ## Default chat room creation Data
 ```
 User space:
   - User space list
-  - User space name
+    - ??? // don't know yet
 Default rooms:
   - Default room list
-  - Default space names
+    - ??? // don't know yet
 ```
 ## Custom chat room Data
 ```
 User space:
   - User space list
-  - User space name
+    - ??? // don't know yet
 Custom rooms:
-  - User info // don't know yet
+  - Custom room list
+    - ??? // don't know yet
 ```
 # Deep Diving Domain Data
 
-We try to understand the user registration form.
+Next step, we try to understand the user registration form.
 
 What kind of items does the user registration form have other than email?
 
@@ -163,6 +163,25 @@ And also, User Space Data's one is defined.
 ```
 User:
   - Email address
+```
+We should understand for user space list.
+
+Through interviews with domain experts, find out user space list items.
+```
+User space list:
+  - User email address
+  - Display name
+```
+
+In this way, other data structures will also fill in the items.
+```
+Default room list:
+  - Room name
+
+Custom room list:
+  - User email address
+  - User space name
+  - Custom room name
 ```
 
 
