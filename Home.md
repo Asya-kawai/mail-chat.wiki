@@ -1,4 +1,4 @@
-# Domain Design
+# Domain design
 
 As the first step, We document the Mail-chat system workflow.
 
@@ -38,6 +38,10 @@ The commands also help show why these domains occur (domain input) and what they
 * When the command was "Register membership", then the domain event is "Membership registered"
 * When the command was "Create user list", then the domain event is "User list created"
 
+# Documenting domains
+
+The first step in domain design is to use a text-based language (that is, natural or mini-language) to understand your workflow and avoid being content with technical implementations.
+
 ## User registration Domain
 ```
 Bounded context: "User registration"
@@ -49,7 +53,7 @@ Workflow:
     - User list(Make sure this user is not yet registered)
     - Confirmation page(Access from the email confirmation page within the deadline)
   Output events:
-    - Create an user space
+    - User registered
   Side effect:
     - Register this member's information in the user list
     - Send an email notifying you that registration is complete
@@ -66,7 +70,7 @@ Workflow:
     - User list(Make sure this user already has registered)
     - User space list(Check whether this user does not yet have a space)
   Output events:
-    - Create default chat rooms
+    - User space created
   Side effects:
     - Nothing
 ```
