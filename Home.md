@@ -25,7 +25,7 @@ This represents the flow to the goal or condition that the customer wants to ach
 
 Use cases are included in the scenario flow to achieve the scenario subgoals. 
 
-## Member registration Domain
+## User registration Domain
 ```
 Bounded context: "User registration"
 Workflow:
