@@ -5,7 +5,7 @@ As the first step, We document the Mail-chat system workflow.
 ## Understanding the production
 
 This production has some domains.
-* Membership registration
+* User registration
 * User space creation
 * Default chat room creation
 
@@ -27,9 +27,9 @@ Use cases are included in the scenario flow to achieve the scenario subgoals.
 
 ## Member registration Domain
 ```
-Bounded context: "Membership registration"
+Bounded context: "User registration"
 Workflow:
-  triggered by: "Register an email and verify it from the membership registration page."
+  triggered by: "Register an email and verify it from the user registration page."
   Primary input:
     - registration form
   Other input:
@@ -46,7 +46,7 @@ Workflow:
 ```
 Bounded context: "User space creation"
 Workflow:
-  triggered by: "User have completed membership registration and logged in."
+  triggered by: "User have completed user registration and logged in."
   Primary input:
     - User login
   Other input:
