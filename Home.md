@@ -1,4 +1,4 @@
-# Domain design
+# Domain Design
 
 As the first step, We document the Mail-chat system workflow.
 
@@ -38,7 +38,7 @@ The commands also help show why these domains occur (domain input) and what they
 * When the command was "Register membership", then the domain event is "Membership registered"
 * When the command was "Create user list", then the domain event is "User list created"
 
-# Documenting domains
+# Documenting Domains
 
 The first step in domain design is to use a text-based language (that is, natural or mini-language) to understand your workflow and avoid being content with technical implementations.
 
@@ -65,7 +65,7 @@ Bounded context: "User space creation"
 Workflow:
   triggered by: "User have completed user registration and logged in."
   Primary input:
-    - User login
+    - User registered
   Other input:
     - User list(Make sure this user already has registered)
     - User space list(Check whether this user does not yet have a space)
@@ -82,7 +82,7 @@ Bounded context: "Default chat room creation"
 Workflow:
   triggered by: "User spaced have been created."
   Primary input:
-    - User space
+    - User space created
   Other input:
     - User space list(Make sure that this user already has a space)
     - Default chat room list(List of chat rooms to create by default)
@@ -108,4 +108,42 @@ Workflow:
   Side effects:
     - Register the custom chat room in the custom chat room list
     - Send a notification that custom chat room has been created
+```
+
+# Documenting Data
+
+And define the data structures associated with the workflow.
+
+## User registration Domain Data
+```
+User:
+  - email address
+  - ??? // don't know yet
+```
+## User space creation Data
+```
+User:
+  - email address
+  - ??? // don't know yet
+
+User space:
+  - User space list
+  - User space name(= user email address)
+```
+## Default chat room creation Data
+```
+User space:
+  - User space list
+  - User space name
+Default rooms:
+  - Default room list
+  - Default space names
+```
+## Custom chat room Data
+```
+User space:
+  - User space list
+  - User space name
+Custom rooms:
+  - user info // don't know yet
 ```
