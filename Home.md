@@ -185,5 +185,12 @@ Custom room list:
 ```
 
 
-# Fleshing out the steps in the Workflow
+# Defining the steps in the Workflow
 
+Third step, the workflow can be broken down into smaller steps.
+smaller step is similar to a "function".
+
+In this case(it is mail-chat), validation, checking user exist and so on.
+
+```
+```
