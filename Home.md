@@ -292,3 +292,5 @@ Step: "Register user"
   else
     return Registration error
 ```
+
+Note: I omitted the details about other workflows.
