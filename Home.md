@@ -7,7 +7,7 @@ As the first step, We document the Mail-chat system workflow.
 This production has some domains.
 * Membership registration
 * User space creation
-* Chat room creation
+* Default chat room creation
 
 ## Glossary
 
@@ -33,11 +33,12 @@ Workflow:
   Primary input:
     - registration form
   Other input:
-    - Membership registration list(Check whether this user is registered)
+    - User list(Make sure this user is not yet registered)
     - Confirmation page(Access from the email confirmation page within the deadline)
   Output events:
     - Create an user space
   Side effect:
+    - Register this member's information in the user list
     - Send an email notifying you that registration is complete
 ```
 
@@ -49,10 +50,26 @@ Workflow:
   Primary input:
     - User login
   Other input:
-    - Membership registration list
-    - User space list
+    - User list(Make sure this user already has registered)
+    - User space list(Check whether this user does not yet have a space)
   Output events:
     - Create default chat rooms
+  Side effects:
+    - Nothing
+```
+
+## Default chat room creation Domain
+```
+Bounded context: "Default chat room creation"
+Workflow:
+  triggered by: "User spaced have been created."
+  Primary input:
+    - User space
+  Other input:
+    - User space list(Make sure that this user already has a space)
+    - Default chat room list(List of chat rooms to create by default)
+  Output events:
+    - Nothing
   Side effects:
     - Nothing
 ```
@@ -61,11 +78,12 @@ Workflow:
 ```
 Bounded context: "Chat room creation"
 Workflow:
-  triggered by: "User spaced have been created."
+  triggered by: ""
   Primary input:
-    - User space
+    - Chat room form
   Other input:
-    - User space list
+    - User list(Make sure this user already has registered)
+    - Chat room list(Check whether this room is not yet owned by this user)
   Output events:
     - Nothing
   Side effects:
