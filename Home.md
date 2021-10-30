@@ -117,13 +117,13 @@ And define the data structures associated with the workflow.
 ## User registration Domain Data
 ```
 User:
-  - email address
+  - Email address
   - ??? // don't know yet
 ```
 ## User space creation Data
 ```
 User:
-  - email address
+  - Email address
   - ??? // don't know yet
 
 User space:
@@ -145,5 +145,26 @@ User space:
   - User space list
   - User space name
 Custom rooms:
-  - user info // don't know yet
+  - User info // don't know yet
 ```
+# Deep Diving Domain Data
+
+We try to understand the user registration form.
+
+What kind of items does the user registration form have other than email?
+
+If the domain expert says "Email only", then User Registration Domain Data can be defined.
+```
+User:
+  - Email address
+```
+
+And also, User Space Data's one is defined.
+```
+User:
+  - Email address
+```
+
+
+# Fleshing out the steps in the Workflow
+
