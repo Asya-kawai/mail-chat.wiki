@@ -1,6 +1,6 @@
 # Domain Design
 
-As the first step, We document the Mail-chat system workflow.
+As the first step, We document the MailChat system workflow.
 
 ## Understanding the production
 
@@ -190,7 +190,7 @@ Custom room list:
 Third step, the workflow can be broken down into smaller steps.
 smaller step is similar to a "function".
 
-In this case(it is mail-chat), validation, checking user exist and so on.
+In this case(it is MailChat), validation, checking user exist and so on.
 
 ```
 ```
