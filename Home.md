@@ -25,6 +25,16 @@ This represents the flow to the goal or condition that the customer wants to ach
 
 Use cases are included in the scenario flow to achieve the scenario subgoals. 
 
+## Document commands
+The commands represent what these domains do for me.
+The commands also help show why these domains occur (domain input) and what they create (domain output).
+
+### Examples
+* When the command was "Occur X", then the domain event is "X happened"
+  * The domain event of "X happened" is the output of this domain, and also the input for another domain
+* When the command was "Register membership", then the domain event is "Membership registered"
+* When the command was "Create user list", then the domain event is "User list created"
+
 ## User registration Domain
 ```
 Bounded context: "User registration"
