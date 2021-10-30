@@ -184,6 +184,32 @@ Custom room list:
   - Custom room name
 ```
 
+But now, these data are too simple to represent the domain model that domain experts think.
+Further interviews with domain experts are needed to understand the domain life cycle.
+
+As a result of the interview, we found that the life cycle of the user registration workflow is as follows.
+
+1. Accept user registration form
+2. Check email address whether string is email format or not
+3. If the email is valid, please register the email with unconfirmed status, registration date today, and email confirmation deadline 10 minutes later.
+4. Otherwise, notice the user that the email address is incorrect
+5. If confirmation is completed by the deadline, update status to confirmed
+6. Otherwise, remain status remains unconfirmed
+
+Now we can update Domain Data as below.
+```
+User:
+  - Email address
+  - status
+  - registration date time
+  - confirmation deadline
+```
+
+And also we need an email validation rule.
+```
+Email:
+  - Validation rule
+```
 
 # Defining the steps in the Workflow
 
