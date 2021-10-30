@@ -8,6 +8,9 @@ This production has some domains.
 * User registration
 * User space creation
 * Default chat room creation
+* Custom chat room creation
+
+Convene stakeholders to organize the outline of various workflows, information necessary for workflow configuration, and connections between workflows.
 
 ## Glossary
 
@@ -79,23 +82,23 @@ Workflow:
     - User space list(Make sure that this user already has a space)
     - Default chat room list(List of chat rooms to create by default)
   Output events:
-    - Nothing
+    - Default chat room created
   Side effects:
     - Nothing
 ```
 
-## Chat room creation Domain
+## Custom chat room creation Domain
 ```
-Bounded context: "Chat room creation"
+Bounded context: "Custom chat room creation"
 Workflow:
   triggered by: ""
   Primary input:
-    - Chat room form
+    - Custom chat room form
   Other input:
     - User list(Make sure this user already has registered)
     - Chat room list(Check whether this room is not yet owned by this user)
   Output events:
-    - Nothing
+    - Custom chat room created
   Side effects:
     - Nothing
 ```
