@@ -72,7 +72,8 @@ Workflow:
   Output events:
     - User space created
   Side effects:
-    - Nothing
+    - Register this user space in the user space list
+    - Send a notification that the user space has been created
 ```
 
 ## Default chat room creation Domain
@@ -86,9 +87,10 @@ Workflow:
     - User space list(Make sure that this user already has a space)
     - Default chat room list(List of chat rooms to create by default)
   Output events:
-    - Default chat room created
+    - Default chat rooms created
   Side effects:
-    - Nothing
+    - Register default chat rooms in the default chat room list
+    - Send a notification that default chat rooms have been created
 ```
 
 ## Custom chat room creation Domain
@@ -104,5 +106,6 @@ Workflow:
   Output events:
     - Custom chat room created
   Side effects:
-    - Nothing
+    - Register the custom chat room in the custom chat room list
+    - Send a notification that custom chat room has been created
 ```
