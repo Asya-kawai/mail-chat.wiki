@@ -48,7 +48,7 @@ Bounded context: "User registration"
 Workflow:
   triggered by: "Register an email and verify it from the user registration page."
   Primary input:
-    - registration form
+    - Registration form
   Other input:
     - User list(Make sure this user is not yet registered)
     - Confirmation page(Access from the email confirmation page within the deadline)
@@ -116,6 +116,10 @@ And define the data structures associated with the workflow.
 
 ## User registration Domain Data
 ```
+Registration form:
+  - Email address
+  - ??? // don't know yet
+
 User:
   - Email address
   - ??? // don't know yet
@@ -140,6 +144,9 @@ Default rooms:
 ```
 ## Custom chat room Data
 ```
+Custom chat room form:
+  - 
+
 User space:
   - User space list
     - ??? // don't know yet
@@ -153,18 +160,16 @@ Next step, we try to understand the user registration form.
 
 What kind of items does the user registration form have other than email?
 
-If the domain expert says "Email only", then User Registration Domain Data can be defined.
+If the domain expert says "Email only", then User Registration Domain Data and User Domain Data can be defined.
 ```
+Registration form:
+  - Email address
+
 User:
   - Email address
 ```
 
-And also, User Space Data's one is defined.
-```
-User:
-  - Email address
-```
-We should understand for user space list.
+additionally, We should understand for user space list.
 
 Through interviews with domain experts, find out user space list items.
 ```
@@ -196,27 +201,94 @@ As a result of the interview, we found that the life cycle of the user registrat
 5. If confirmation is completed by the deadline, update status to confirmed
 6. Otherwise, remain status remains unconfirmed
 
-Now we can update Domain Data as below.
+Now we can add Domain Data as below.
 ```
-User:
+Pre-registered user:
   - Email address
   - status
   - registration date time
   - confirmation deadline
+
+Registered user:
+  - Email address
+  - status
+  - registration date time
+  - confirmation date time
 ```
 
 And also we need an email validation rule.
 ```
-Email:
+Email rule:
   - Validation rule
 ```
 
+This rule is used in the workflow component called a "step"(The steps will be explained in the next chapter).
+
+Note: I omitted the details about other domain models.
+
 # Defining the steps in the Workflow
 
-Third step, the workflow can be broken down into smaller steps.
+Third, the workflow can be broken down into smaller steps.
 smaller step is similar to a "function".
 
 In this case(it is MailChat), validation, checking user exist and so on.
 
 ```
+Workflow:
+  triggered by: "Register an email and verify it from the user registration page."
+  Primary input:
+    - Registration form
+  Other input:
+    - User list(Make sure this user is not yet registered)
+    - Confirmation page(Access from the email confirmation page within the deadline)
+  Output events:
+    - User registered
+  Side effect:
+    - Register this member's information in the user list
+    - Send an email notifying you that registration is complete
+
+  // Step 1
+  do Validate email
+  // Step 2
+  do Pre-register user
+  // Step 3
+  do Register user
+  // Step 4
+  return "User registered"(if no errors)
+```
+We can define the extra details for each steps.
+```
+Step: "Validate email"
+  input: Registration form(Domain Data)
+  output: User(Domain Data) OR Validation Error(New Domain Data)
+
+  Validate that the given string matches the email address format rules.
+  Check that the given email address does not exist.
+
+  if everything is OK, then:
+    return User
+  else
+    return Validation Error
+
+Step: "Pre-registration user"
+  input: User
+  output: Pre-registered user(Domain Data) OR Registration error(New Domain Data)
+
+  Pre-register user information.
+
+  if everything is OK, then:
+    return Pre-registered user
+  else
+    return Registration error
+
+Step: "Register user"
+  input: Pre-registered user
+  output: Registered user OR Registration error
+
+  Check that the confirmation is complete.
+
+  if everything is OK, then:
+    return Registered user
+  else
+    return Registration error
 ```
