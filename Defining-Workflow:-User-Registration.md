@@ -26,5 +26,6 @@ Workflow:
 
 Registration form:
 ```
+Display name
 Email address
 ```
