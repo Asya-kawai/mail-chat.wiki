@@ -17,10 +17,14 @@ Workflow:
   // Step 1
   do Validate email
   // Step 2
-  do Pre-register user
+  do validate display name
+    if 0 < length name < 128 then ok
+    else ng
   // Step 3
-  do Register user
+  do Pre-register user
   // Step 4
+  do Register user
+  // Step 5
   return "User registered"(if no errors)
 ```
 
