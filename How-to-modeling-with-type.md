@@ -10,8 +10,8 @@ Look at some of the patterns of a typical domain.
 
 We define the case name(CustomerId) as a constructor function.
 ```
-utop # type customerId = CustomerId of int ;;
-type customerId = CustomerId of int
+utop # type customer_id = CustomerId of int ;;
+type customer_id = CustomerId of int
 ```
 
 We can create customer ID by using the case name(CustomerId).
@@ -24,4 +24,15 @@ We are also able to deconstruct or unwrap a single case union by using pattern m
 ```
 utop # let (CustomerId v) = c ;;
 val v : int = 1
+```
+
+## Combinations of values with AND
+
+We can define AND relationship by using record.
+```
+utop # type customer = {
+  customer_id : customer_id;
+  customer_info : customer_info;
+};;
+type customer = { customer_id : customer_id; customer_info : customer_info; }
 ```
