@@ -36,3 +36,18 @@ utop # type customer = {
 };;
 type customer = { customer_id : customer_id; customer_info : customer_info; }
 ```
+
+## Choice with OR.
+
+```
+utop # type customer_valid_email = CustomerValidEmail of string ;;
+type customer_valid_email = CustomerValidEmail of string
+
+utop # type sutomer_invalid_email = CustomerInvalidEmail of string ;;
+type sutomer_invalid_email = CustomerInvalidEmail of string
+
+utop # type cusotmer_email = 
+  | CustomerValidEmail
+  | CustomerInvalidEmail ;;
+type cusotmer_email = CustomerValidEmail | CustomerInvalidEmail
+```
