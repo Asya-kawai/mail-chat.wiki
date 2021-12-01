@@ -51,3 +51,18 @@ utop # type cusotmer_email =
   | CustomerInvalidEmail ;;
 type cusotmer_email = CustomerValidEmail | CustomerInvalidEmail
 ```
+
+## Modeling workflows
+
+Some workflows might have multiple inputs and outputs.
+In this case, we just create a new type, which use multiple inputs or outputs.
+
+```
+type workflow_input =
+  | Input1
+  | Input2 ;;
+
+type workflow_output =
+  | Output1
+  | Output2 ;;
+```
