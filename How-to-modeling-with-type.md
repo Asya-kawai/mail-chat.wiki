@@ -1,4 +1,4 @@
-# modeling patterns with type in a Domain Model
+# Modeling patterns with type in a Domain Model
 
 Look at some of the patterns of a typical domain.
 
