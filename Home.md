@@ -43,6 +43,7 @@ The commands also help show why these domains occur (domain input) and what they
 The first step in domain design is to use a text-based language (that is, natural or mini-language) to understand your workflow and avoid being content with technical implementations.
 
 ## User registration Domain
+
 ```
 Bounded context: "User registration"
 Workflow:
@@ -57,6 +58,27 @@ Workflow:
   Side effect:
     - Register this member's information in the user list
     - Send an email notifying you that registration is complete
+```
+
+We also describe these flow as a picture.
+
+```
+ +------------------+
+ |Input:            |
+ |Registartion form |
+ +------------------+
+       |           
+       v 
+ +------------------+       +------------------------------------------------------------+
+ |Workflow:         |       | SideEffect:                                                |
+ |User registration |------>| - Register the user space in the user space list.          |
+ +------------------+       | - Send a notification that the user space has been created.|
+       |                    +------------------------------------------------------------+
+       v
+ +--------------------+
+ |Output:             |
+ |UserRegistered event|
+ +--------------------+
 ```
 
 ## User space creation Domain
