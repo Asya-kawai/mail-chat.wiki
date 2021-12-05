@@ -38,6 +38,36 @@ The commands also help show why these domains occur (domain input) and what they
 * When the command was "Register membership", then the domain event is "Membership registered"
 * When the command was "Create user list", then the domain event is "User list created"
 
+We show document commands as a figure.
+
+```
+ +-----+
+ |Event|
+ +-----+ 
+    |   
+    | Triggers.
+    v   
+ +-------+                            
+ |Command|                            
+ +-------+                            
+    |                                 
+    | Input data needed from workflow.
+    v   
+ +--------+
+ |Workflow|
+ +--------+
+    |   
+    | Output next events.
+    |  +-----+
+    +--|Event|
+    |  +-----+
+    |  +-----+
+    +--|Event|           
+    |  +-----+                                                     
+    |   
+    +-- ...
+```
+
 # Documenting Domains
 
 The first step in domain design is to use a text-based language (that is, natural or mini-language) to understand your workflow and avoid being content with technical implementations.
@@ -60,7 +90,7 @@ Workflow:
     - Send an email notifying you that registration is complete
 ```
 
-We also describe these flow as a picture.
+We also show these flow as a figure.
 
 ```
  +------------------+
