@@ -95,7 +95,7 @@ We also show these flow as a figure.
 ```
  +------------------+
  |Input:            |
- |Registartion form |
+ |Registration form |
  +------------------+
        |           
        v 
