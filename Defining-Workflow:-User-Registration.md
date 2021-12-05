@@ -33,3 +33,9 @@ Registration form:
 Display name
 Email address
 ```
+
+Output:
+We should use the result type?
+```
+Result type?
+```
