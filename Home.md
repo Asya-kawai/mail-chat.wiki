@@ -41,30 +41,31 @@ The commands also help show why these domains occur (domain input) and what they
 We show document commands as a figure.
 
 ```
+ 
  +-----+
  |Event|
- +-----+ 
-    |   
+ +-----+
+    |
     | Triggers.
-    v   
- +-------+                            
- |Command|                            
- +-------+                            
-    |                                 
+    v
+ +-------+
+ |Command|
+ +-------+
+    |
     | Input data needed from workflow.
-    v   
+    v
  +--------+
  |Workflow|
  +--------+
-    |   
+    |
     | Output next events.
     |  +-----+
     +--|Event|
     |  +-----+
     |  +-----+
-    +--|Event|           
-    |  +-----+                                                     
-    |   
+    +--|Event|
+    |  +-----+
+    |
     +-- ...
 ```
 
