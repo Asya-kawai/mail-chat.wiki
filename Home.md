@@ -12,7 +12,7 @@ This production has some domains.
 
 Convene stakeholders to organize the outline of various workflows, information necessary for workflow configuration, and connections between workflows.
 
-## Glossary For DDD
+## Glossary for DDD
 
 Domains have different business activities.
 * Workflows
