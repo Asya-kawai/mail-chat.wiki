@@ -4,7 +4,7 @@ The domain experts, the development team, other stakeholders, and the source cod
 
 The code is designed to reflect the shared mental model directly!
 
-https://github.com/Asya-kawai/mail-chat/blob/main/Pictures/shared_mental_model.txt
+The example of Shared Mental Model: https://github.com/Asya-kawai/mail-chat/blob/main/Pictures/shared_mental_model.txt
 
 # Benefits from DDD
 
@@ -37,4 +37,4 @@ In other words, Event Storming is a workshop(or meeting) to come together a wide
 
 During the workshop, people write down business events on sticky notes and stick them on the wall(Some people use online tools such as [miro](https://miro.com/)).
 
-https://github.com/Asya-kawai/mail-chat/blob/main/Pictures/event_storming.txt
+The example of Event Storming: https://github.com/Asya-kawai/mail-chat/blob/main/Pictures/event_storming.txt
