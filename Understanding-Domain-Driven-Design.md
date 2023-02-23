@@ -72,3 +72,8 @@ and subdomains within the problem space are also mapped to bounded contexts.
 Here's the idea of ​​a mapping between domains and bounded contexts.
 
 The example for mapping between domains and bounded contexts: https://github.com/Asya-kawai/mail-chat/blob/main/Pictures/mapped_bounded_context.txt
+
+# Others
+
+* Creating Context Maps:
+* Defining a Ubiquitous Language:
