@@ -36,3 +36,5 @@ This is a collaborative process for discovering business events and their associ
 In other words, Event Storming is a workshop(or meeting) to come together a wide variety of people(not just developers and domain experts but all the other stakeholders).
 
 During the workshop, people write down business events on sticky notes and stick them on the wall(Some people use online tools such as [miro](https://miro.com/)).
+
+https://github.com/Asya-kawai/mail-chat/blob/main/Pictures/event_storming.txt
