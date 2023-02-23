@@ -31,7 +31,7 @@ Our rules:
 
 ## How to discover Domains?
 
-A good fit for DDD approach is **Event Storming**.  
+A good fit for DDD approach is **Event Storming**.  Group sticky notes
 This is a collaborative process for discovering business events and their associated workflows.  
 In other words, Event Storming is a workshop(or meeting) to come together a wide variety of people(not just developers and domain experts but all the other stakeholders).
 
@@ -43,7 +43,15 @@ Group the sticky notes after the discussion.
 
 The example of Grouping sticky notes: https://github.com/Asya-kawai/mail-chat/blob/main/Pictures/event_storming_2.txt
 
-Note:
-
+Note:  
 When converting a paper-based system to a computerized system, it is often not necessary to convert all at once.  
 You should start by looking at your system as a whole and converting only the parts that will benefit the most.
+
+## How to get what caused Domain Events to occur?
+
+Use **comamnds** which is written in imperative form:  
+Do something for us, Make X happen and so on.
+
+In other words, we want to express domain events using imperative expressions called commands.
+
+When command was "Send an order form to ABC.Inc", then if workflow sent the order, the corresponding Domain Event is "Order form sent".
