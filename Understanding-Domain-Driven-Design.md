@@ -60,3 +60,15 @@ Events trigger commands that initiate some workflow. The command output is the w
 Workflow outputs are some events that can trigger other commands.
 
 Overall flow chart: https://github.com/Asya-kawai/mail-chat/blob/main/Pictures/command.txt
+
+## How to map domains and bounded contexts?
+
+We should distinguish between a "Problem space" and a "Solution space".
+And they must be treated as different things.
+
+The problem space is mapped to the solution space as a domain model,
+and subdomains within the problem space are also mapped to bounded contexts.
+
+Here's the idea of ​​a mapping between domains and bounded contexts.
+
+The example for mapping between domains and bounded contexts: https://github.com/Asya-kawai/mail-chat/blob/main/Pictures/mapped_bounded_context.txt
