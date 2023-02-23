@@ -38,3 +38,12 @@ In other words, Event Storming is a workshop(or meeting) to come together a wide
 During the workshop, people write down business events on sticky notes and stick them on the wall(Some people use online tools such as [miro](https://miro.com/)).
 
 The example of Event Storming: https://github.com/Asya-kawai/mail-chat/blob/main/Pictures/event_storming.txt
+
+Group the sticky notes after the discussion.
+
+The example of Grouping sticky notes: https://github.com/Asya-kawai/mail-chat/blob/main/Pictures/event_storming_2.txt
+
+Note:
+
+When converting a paper-based system to a computerized system, it is often not necessary to convert all at once.  
+You should start by looking at your system as a whole and converting only the parts that will benefit the most.
