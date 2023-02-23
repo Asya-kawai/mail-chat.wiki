@@ -14,3 +14,9 @@ https://github.com/Asya-kawai/mail-chat/blob/main/Pictures/shared_mental_model.t
 * High maintainability
 
 and so on.
+
+# Way of proceeding
+
+The first guideline says to focus on business events rather than data structures.
+
+A typical business process can be thought of as a series of data or document transformations.
