@@ -19,7 +19,8 @@ and so on.
 
 The first guideline says to focus on business events rather than data structures.
 
-A typical business process can be thought of as a series of data or document transformations.  
+A typical business process can be thought of as a series of data or document transformations.
+
 It's important to figure out static data(outside triggers, time-based triggers, or observations) as part of the design.  
 This is called **Domain Events**.
 
@@ -28,7 +29,10 @@ Domain Events are the starting point for business processes we want to model.
 Our rules:
 * Domain Events are always written in the past tense.
 
-## How to discover the Domain?
+## How to discover Domains?
 
 A good fit for DDD approach is **Event Storming**.  
-This is a collaborative process for discovering business events and their associated workflows.
+This is a collaborative process for discovering business events and their associated workflows.  
+In other words, Event Storming is a workshop(or meeting) to come together a wide variety of people(not just developers and domain experts but all the other stakeholders).
+
+During the workshop, people write down business events on sticky notes and stick them on the wall(Some people use online tools such as [miro](https://miro.com/)).
