@@ -8,10 +8,10 @@ https://github.com/Asya-kawai/mail-chat/blob/main/Pictures/shared_mental_model.t
 
 # Benefits from DDD
 
-* Faster tme to market
-* High business value
-* Lean
-* High maintainability
+* Faster time to market: When shares the same model between developers and the codebase, increases the chances of solving problems quickly.
+* High business value: We are more likely to be able to tailor and accurately solve problems, happier customers and less likely to get off track.
+* Lean: Clarifies requirements and wastes less time.
+* High maintainability: Sharing the same model makes code changes easier and less error prone.
 
 and so on.
 
@@ -19,4 +19,12 @@ and so on.
 
 The first guideline says to focus on business events rather than data structures.
 
-A typical business process can be thought of as a series of data or document transformations.
+A typical business process can be thought of as a series of data or document transformations.  
+It's important to figure out static data(outside triggers, time-based triggers, or observations) as part of the design.  
+This is called "**Domain Events**".
+
+Domain Events are the starting point for business processes we want to model.
+
+Our rules:
+* Domain Events are always written in the past tense.
+
