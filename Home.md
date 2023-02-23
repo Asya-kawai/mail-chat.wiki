@@ -29,7 +29,7 @@ This represents the flow to the goal or condition that the customer wants to ach
 Use cases are included in the scenario flow to achieve the scenario subgoals. 
 
 ## Document commands
-The commands represent what these domains do for me.
+The commands represent what these domains do for our workflows.
 The commands also help show why these domains occur (domain input) and what they create (domain output).
 
 ### Examples
