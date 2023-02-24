@@ -56,8 +56,7 @@ In other words, we want to express domain events using imperative expressions ca
 
 When command was "Send an order form to ABC.Inc", then if workflow sent the order, the corresponding Domain Event is "Order form sent".
 
-Events trigger commands that initiate some workflow.
-In other words, a command can be called an entry point for sending input data to a workflow perhaps...
+Events trigger commands that initiate some workflow.  
 Workflow outputs are some events that can trigger other commands.
 
 Overall flow chart: https://github.com/Asya-kawai/mail-chat/blob/main/Pictures/command.txt
